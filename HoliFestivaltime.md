@@ -1,0 +1,2 @@
+Holi, also known as Holi and Colours, is a festival that many countries attach great importance to. We're proud to introduce Holi-Festival-time, an app that brings you through the charm of this unique festival in a riot of colourful dyes! I hope more people know about this festival and love it! ~
+![Simulator Screenshot - iPhone 8 Plus - 2024-03-06 at 08 37 00](https://github.com/weqrewqre/HoliFestivaltime/assets/157354431/0e9cef74-bbbc-4b85-b5e3-1310d355b46b)
